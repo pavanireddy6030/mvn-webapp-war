@@ -6,7 +6,7 @@
 
   <groupId>com.priya</groupId>
   <artifactId>webapp</artifactId>
-  <version>8.9.9-Snapshot</version>
+ <version>8.9.9-SNAPSHOT</version>
   <packaging>war</packaging>
 
   <name>webapp Maven Webapp</name>
